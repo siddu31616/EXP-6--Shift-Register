@@ -1,4 +1,4 @@
-<img width="1846" height="1029" alt="WAVEFORM" src="https://github.com/user-attachments/assets/dff7f3bb-964c-4c64-af34-9fb2d04466e7" /># EXP-6--Shift-Register
+
 # Design and Verification of a 4-bit Serial-In Parallel-Out (SIPO) Shift Register
 ## Aim
 
